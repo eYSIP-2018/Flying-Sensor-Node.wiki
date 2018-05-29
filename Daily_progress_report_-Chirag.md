@@ -1,3 +1,22 @@
+## Day-4 (29/05/2018)
+Implementation
+* GPIO register programming for digital o/p 
+* Working on GPIO digital output
+* Keil setup was done using reference from http://fabioangeletti.altervista.org/blog/set-up-keil-for-stm32-discovery-boards/?doing_wp_cron=1527586535.4905180931091308593750
+* Uploaded HEX file on pluto x --> o/p obtained using std peripheral library (reference https://makbit.com/web/firmware/tutorial-getting-started-with-stm32f3-discovery-board/)
+* Some issues regarding flashing of code were faced and issue of disconnecting og Pluto Monitor when connecting to app was observed. it was resolved by keeping a single project active in cygnus and by cleaning and rebuilding files.
+
+## Day-3 (28/05/2018)
+Implementation
+* Learnt GPIO register programming digital o/p 
+* Working on GPIO digital output
+* Tried implementing the same on Pluto X (no output was obtained)
+* Pin mapping of Pluto X was verified and identified four methods for GPIO interfacing
+1. stm32_hal libraries
+2. stm32 std peripheral libraries --> Implemented this
+3. stm32 without libraries --> Implemented this
+4. stm32 using pluto x peripheral libraries
+
 ## Day-2 (26/05/2018)
 Implementation
 * Implemented timer APIs of Pluto X
