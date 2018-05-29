@@ -1,3 +1,10 @@
+# Day-3 (28/05/2018)
+
+* Read the documentation of the graphing libraries in javascript like plotly.js and chart.js
+* Plotted the graph of the recieved data along with the timestamp.
+* Plotted the real time graph using the chart-js streaming plugin.
+* The sensor readings can now be observed at the server
+
 # Day-2 (26/05/2018)
 Implementation
 
