@@ -1,3 +1,11 @@
+## Day-5 (30/05/2018)
+Implementation
+* GPIO register programming for digital o/p was tried on PlutoPilot.cpp but the output was not observed. Various different 
+  configurations were tried for setting up the same but was not successful. 
+* Implemented digital read on STM32f303CB using keil
+* Implemented a project of controlling led using a push Button
+* Interrupt registers on STM32f303 was researched.
+
 ## Day-4 (29/05/2018)
 Implementation
 * GPIO register programming for digital o/p 
