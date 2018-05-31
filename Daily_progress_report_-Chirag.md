@@ -1,3 +1,9 @@
+## Day-6 (31/05/2018)
+Implementation
+* External Interrupt was implemented and a LED was toggled on both falling and rising edge. This will help when reading pulse widths for one wire protocol
+* Updated the testing codes on github in STM32f303 sample folder
+* Attended the talk on geopolitics
+
 ## Day-5 (30/05/2018)
 Implementation
 * GPIO register programming for digital o/p was tried on PlutoPilot.cpp but the output was not observed. Various different 
