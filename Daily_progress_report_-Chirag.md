@@ -1,6 +1,6 @@
 ## Day-7 (1/06/2018)
 Implementation
-* Timer configurations on STM32f303 were researched.
+* Timer configurations of STM32f303 and configuration registers were researched.
 * Timer Interrupt was implemented and a LED was toggled on overflow. 
 * Updated the testing codes on github in STM32f303 sample folder
 * Attended the Yoga session
