@@ -1,6 +1,12 @@
+## Day-7 (1/06/2018)
+Implementation
+* Timer Interrupt was implemented and a LED was toggled on overflow. 
+* Updated the testing codes on github in STM32f303 sample folder
+* Attended the Yoga session
+
 ## Day-6 (31/05/2018)
 Implementation
-* External Interrupt was implemented and a LED was toggled on both falling and rising edge. This will help when reading pulse widths for one wire protocol
+* External Interrupt was implemented and a LED was toggled on both falling and rising edge. 
 * Updated the testing codes on github in STM32f303 sample folder
 * Attended the talk on geopolitics
 
