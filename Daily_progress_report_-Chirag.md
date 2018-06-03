@@ -1,3 +1,18 @@
+## Day-9 (3/06/2018)
+Implementation
+* USB - TTL was tried using Arduino TX-RX pins to completely understand the working of it. DTR pin was not necessary and this point was understood. 
+* USART2 was implemented on PLUTOX board (successfully) using RX interrupts and TX using polling method.
+* A program to echo data was written
+* Restructured the GitHub content and codes, references and related documentation were updated.
+* LM35 an analog temperature senor was interfaced. 
+
+## Day-8 (2/06/2018)
+Implementation
+* USART configurations of STM32f303 and configuration registers were researched.
+* USART was tried on PLUTOX board (Not Successful)
+* USB to TTL was also tried but satisfactory results weren't obtained
+* Attended the Yoga session
+
 ## Day-7 (1/06/2018)
 Implementation
 * Timer configurations of STM32f303 and configuration registers were researched.
