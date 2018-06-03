@@ -4,7 +4,6 @@ Implementation
 * USART2 was implemented on PLUTOX board (successfully) using RX interrupts and TX using polling method.
 * A program to echo data was written
 * Restructured the GitHub content and codes, references and related documentation were updated.
-* LM35 an analog temperature senor was interfaced. 
 
 ## Day-8 (2/06/2018)
 Implementation
