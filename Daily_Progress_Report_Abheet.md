@@ -4,6 +4,8 @@
 * Localisation of the tag can be done using Decawave App
 * The motors of the drone were tested using RC transmitter.
 * Wiring of the reciever with the autopilot(Pixhawk) was done
+* Downloaded Mavros for establishing communication with Pixhawk using MavLink
+* The data of the sensors are published on the topics by group name /mavros
 
 # Day-5 (05/06/2018)
 
