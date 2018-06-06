@@ -1,7 +1,9 @@
 # Day-6 (06/06/2018)
 
-* The tags(DWM 1000) were setup in the lab.
+* The RF tags were setup in the lab.
 * Localisation of the tag can be done using Decawave App
+* The motors of the drone were tested using RC transmitter.
+* Wiring of the reciever with the autopilot(Pixhawk) was done
 
 # Day-5 (05/06/2018)
 
