@@ -1,3 +1,20 @@
+# Day-6 (06/06/2018)
+
+* The tags(DWM 1000) were setup in the lab.
+* Localisation of the tag can be done using Decawave App
+
+# Day-5 (05/06/2018)
+
+* Installed Qgroundcontroller and read about the ground control stations.
+* Wiring of pixhawk was done and telemetry was established.
+* Setup up PixHawk and checked the buzzer and gps module.
+* Read about connection of Transmitter(FS-CT6B) and Reciever(FS-6RB).
+
+# Day-4 (29/05/2018)
+
+* Added bootstrap to the website 
+* Developed a UI for the portal.
+
 # Day-3 (28/05/2018)
 
 * Read the documentation of the graphing libraries in javascript like plotly.js and chart.js
