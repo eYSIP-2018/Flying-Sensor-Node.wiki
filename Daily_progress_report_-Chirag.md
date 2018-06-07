@@ -1,3 +1,33 @@
+## Day-13 (7/06/2018)
+Implementation
+* Progress was presented.
+* RF tag related UART configuration was researched. API guide of the DWM1001 specifies in detail the necessary TLV format for getting the location from the TAG.
+* Following the steps provided in the UART guide the request data was sent to the TAG using an Arduino and using serial terminal through a USB - TTL converter. But the response couldn't be verified.
+* RPi example provided by DecaWave was tried but the same could not be implemented due to compilation errors. 
+* Realterm - a serial app was used to send the request in hex. The response was obtained. The error seems to be in the method of sending which involved sending the first and second bytes separately but sending them together separated by space helped in resolving the same and response was obtained on the terminal.
+
+## Day-12 (6/06/2018)
+Implementation
+* RF tags were properly attached to the walls using rope and double sided tape and they were reconfigured.
+* RF tag related UART configuration was studied. Libraries for the same weren't available from the manufacturer but after going through the documentation and forum it was realized that examples for RPi were provided.
+* Pixhawk was setup on the drone and esc were calibrated to test the bldc motors but it was realized that a ppm encoder was necessary to calibrate RC transmitter / Reciever which in turn was required for testing.
+* The receiver was used directly for testing the bldc motors and each motor was tested individually.
+* Presentation for the weekly progress was made.
+* Multiwii Serial Protocol and msp library function of CleanFlight was understood through Simran Sir. 
+
+## Day-11 (5/06/2018)
+Implementation
+* Setup RF tags on the table but the distance was very less in between
+* The tags were set up on the walls and each anchor and tag was configured.
+* Localization was verified using DecaWave android app
+* A program to blink led was written and incorporated in the Pluto X firmware and successfully tested.
+* It was understood that the delay using for function wasn't working on the pluto x and hence the timer api was used provide delay
+* Pixhawk was setup and telemetry between Ground Control Station and pixhawk was established. A GPS fix was obtained for the same. 
+
+## Day-10 (4/06/2018)
+Implementation
+* Workshop on TRIZ
+
 ## Day-9 (3/06/2018)
 Implementation
 * USB - TTL was tried using Arduino TX-RX pins to completely understand the working of it. DTR pin was not necessary and this point was understood. 
