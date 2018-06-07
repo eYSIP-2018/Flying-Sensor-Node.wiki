@@ -1,3 +1,10 @@
+# Day-7 (07/06/2018)
+
+* Accelerometer and Compass caliberation on QgroundControl was done.
+* PixHawk connection to the Drone along with GPS,buzzer,Switch and telemetry was done.
+* The Imu data was not published on the topics as rcRoll and rcThrottle was not caliberated
+* Installed plugins and mavros extras package for mavros commands
+
 # Day-6 (06/06/2018)
 
 * The RF tags were setup in the lab.
