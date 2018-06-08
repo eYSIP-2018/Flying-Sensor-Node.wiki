@@ -1,4 +1,4 @@
-## Day-13 (7/06/2018)
+## Day-14 (8/06/2018)
 Implementation
 * RF tag data was implemented on ARDUINO pro mini. Care had to be taken to send the data together as bits and not in ASCII.
 *The sent data was verified using hyper serial port and the response was also verified using the same. The correct response was obtained and verified using an online hex to little endian converter.
