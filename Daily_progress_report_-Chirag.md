@@ -1,5 +1,14 @@
 ## Day-13 (7/06/2018)
 Implementation
+* RF tag data was implemented on ARDUINO pro mini. Care had to be taken to send the data together as bits and not in ASCII.
+*The sent data was verified using hyper serial port and the response was also verified using the same. The correct response was obtained and verified using an online hex to little endian converter.
+* The response was received in char array on Arduino and the same was verified by printing on hyper serial port. 
+* The same was verified using STM32f303CB by compiling in Keil.
+* Pluto X code was modified to get the same functionality. i.e. a button press sends request and the response is verified by connecting the rx pin of stm32 to the rx of USB -TTL converter.
+* By modifying plutopilot.cpp same could not be obtained hence the main file was modified and the response is being obtained but the data rate is not controlled athe button doesn't seem to be working hence further modification will be carried out.
+
+## Day-13 (7/06/2018)
+Implementation
 * Progress was presented.
 * RF tag related UART configuration was researched. API guide of the DWM1001 specifies in detail the necessary TLV format for getting the location from the TAG.
 * Following the steps provided in the UART guide the request data was sent to the TAG using an Arduino and using serial terminal through a USB - TTL converter. But the response couldn't be verified.
