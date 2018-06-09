@@ -1,5 +1,16 @@
+# Day-8 (08/06/2018)
+
+* Caliberated Pixhawk using Joystick.
+* Interfaced PixHawk with Rpi 3 using telemetry.
+* Flashed APsync to the SD card of Rpi
+* Apsync contains libraries like Mavproxy,Mavlink, Cherrypy ,Apweb.
+* Recieved pixhawk data on Rpi 3 using ethernet connection and ssh over the laptop.
+
+
+
 # Day-7 (07/06/2018)
 
+* Progress was presented to Prof Kavi Arya.
 * Accelerometer and Compass caliberation on QgroundControl was done.
 * PixHawk connection to the Drone along with GPS,buzzer,Switch and telemetry was done.
 * The Imu data was not published on the topics as rcRoll and rcThrottle was not caliberated
