@@ -1,10 +1,19 @@
+# Day-9 (09/06/2018)
+
+* Tried established mavlink connection with pixhawk using Rpi but terminal showed no heartbeat.
+* Connected the RC receiver to the Pixhawk using PPM encoder.
+* Calibrated the radio  using qgroundcontrol.
+* Tested all the motors.
+* Pixhawk unable to connect to GCS
+* Telemetry times out showing message 'no heartbeat received' or 'unable to connect to port /dev/USB0.
+
 # Day-8 (08/06/2018)
 
-* Caliberated Pixhawk using Joystick.
+* Calibrated Pixhawk using Joystick.
 * Interfaced PixHawk with Rpi 3 using telemetry.
 * Flashed APsync to the SD card of Rpi
 * Apsync contains libraries like Mavproxy,Mavlink, Cherrypy ,Apweb.
-* Recieved pixhawk data on Rpi 3 using ethernet connection and ssh over the laptop.
+* Received pixhawk data on Rpi 3 using ethernet connection and ssh over the laptop.
 
 
 
