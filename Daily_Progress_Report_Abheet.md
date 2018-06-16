@@ -1,3 +1,20 @@
+# Day-12 (13/06/2018)
+* As pixhawk configuration was a failure we moved on to navio 2 for drone configuration using Rpi3 for processing.
+* Wiring of NAVIO2 and Rpi3 with the drone was done.
+* Connection between the drone and the ground control station was established.
+* The drone received values from the GCS and motors were tested.
+
+# Day-11 (12/06/2018)
+* Pluto X publishes some values on the app like battery voltage.
+* First aim was to get voltage values from the drone on the terminal as that was already being published on the app
+* The required protocol MSP_ANALOG was configured and message type was added to the protocol
+* The voltage value was received and pubished on a topic.
+
+# Day-10 (11/06/2018)
+
+* Worked on the pluto_drone package for recieving values using MSP protocol.
+* Multi Wii Protocol is a standard protocol which contains all parameter definitions required for drone        navigation
+
 # Day-9 (09/06/2018)
 
 * Tried established mavlink connection with pixhawk using Rpi but terminal showed no heartbeat.
