@@ -52,7 +52,7 @@ You are now ready to begin
       - TOOLCHAINDIR = E:\Drone\Drona_aviation\Cygnus\tools\toolchain\gcc-arm\bin
       - TOOLCHAINBASEDIR = E:\Drone\Drona_aviation\Cygnus\tools\toolchain\gcc-arm
 
-- Right Click on PlutoX and select Import-> C/C++ -> Existing project as Makefile Project
+- Right Click on PlutoX and select Import --> C/C++ --> Existing project as Makefile Project
 
 - Goto Windows -> Perspective -> Open Perspective -> others --> C/C++ debug
 
