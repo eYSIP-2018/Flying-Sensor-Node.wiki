@@ -18,8 +18,6 @@
 
       2. CoreApplication_1.0.0.201805021111.jar
 
-
-***
  
 - Launch Cygnus.exe
 
@@ -43,7 +41,6 @@ You are now ready to begin
 
 - Extract Cygnus-Deneb-1-0-5-linux.tar.gz
 
-***
  
 - Run Cygnus
 
