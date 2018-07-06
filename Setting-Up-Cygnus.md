@@ -1,6 +1,6 @@
-### Setting Up Cygnus
+# Setting Up Cygnus
 
-#For Windows
+## For Windows
 - Extract Cygnus-Deneb-1-0-5-win
 
 - Patching (Change the drive and folder path accordingly):
