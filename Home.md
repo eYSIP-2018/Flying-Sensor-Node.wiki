@@ -1,7 +1,7 @@
 #Welcome to the Flying-Sensor-Node wiki!
 
 ## Outdoor
-*  After setting up the raspberry with the custom image and configuring
+After setting up the raspberry with the custom image and configuring
 the quad-copter using mission planner do the following :-
 * Step 1 - Change directory to Drone-Server
 * Step 2 - Run command ”sudo modprobe bcm2835-v4l2” to get video
