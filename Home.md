@@ -1,4 +1,4 @@
-#Welcome to the Flying-Sensor-Node wiki!
+# Welcome to the Flying-Sensor-Node wiki!
 
 ## Outdoor
 After setting up the raspberry with the custom image and configuring
